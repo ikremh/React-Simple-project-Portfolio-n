@@ -7,7 +7,7 @@ function CardExample() {
       title: "To Do List Project",
       description: "هذا مشروع بسيط لقائمة المهام حيث يمكنك إضافة مهام جديدة، حذف المهام المكتملة، وتحديث حالة المهام.",
       video: process.env.PUBLIC_URL + "/videos/to do list.mp4",
-      link: process.env.PUBLIC_URL + "/js to do list/task.html"
+      link: process.env.PUBLIC_URL + "/todolist/task.html"
     },
     {
       title: "Store Project",
